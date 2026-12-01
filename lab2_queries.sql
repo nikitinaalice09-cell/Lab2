@@ -8,9 +8,10 @@ WHERE lab_number BETWEEN 100 AND 199
   AND workplaces_count > 20;
 
 -- 2. Выбрать дни недели и номера пар, на которых 106 лаборатория занята.
-SELECT day_of_week, pair_number
+SELECT DISTINCT day_of_week, pair_number
 FROM schedule
-WHERE lab_number = 106;
+WHERE lab_number = 106
+ORDER BY day_of_week, pair_number;
 
 -- 3. Создать таблицу, содержащую данные 2 запроса с указанием данных
 --    из таблицы «расписание».
